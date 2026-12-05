@@ -1,0 +1,31 @@
+dungeons:
+  Hellz:
+    name: Hellz
+    ingredient: MAGMA_CREAM
+  shaldornkeep:
+    name: Shaldorn Keep
+    ingredient: IRON_BLOCK
+  snowcloak:
+    name: Snowcloak
+    ingredient: BLUE_ICE
+posts:
+  Hellz:
+    world: spawn
+    x: 263.553
+    y: 83.0
+    z: 153.408
+  shaldornkeep:
+    world: spawn
+    x: 255.568
+    y: 83.0
+    z: 161.175
+  snowcloak:
+    world: spawn
+    x: 271.484
+    y: 83.0
+    z: 161.454
+  boss:
+    world: spawn
+    x: 278.5
+    y: 82.0
+    z: 178.5

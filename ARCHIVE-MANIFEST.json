@@ -1,0 +1,33 @@
+{
+  "name": "BMSDungeonGates",
+  "repo": "BMSDungeonGates",
+  "version": "1.1.0",
+  "live": true,
+  "artifact": "artifacts/BMSDungeonGates-1.0.0.jar",
+  "sha256": "2869ef25227aff1c6ff7b9e2f92e03719d9cae8e8c6761a3e2433f2898c1e704",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/gates/BMSDungeonGates",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\entry_key_fix_20261126\\BMSDungeonGates.java",
+      "sha256": "590f76b3a5974e41cc4704e3f1feb1ca0f894daf0b223e5f0c5d69c88cb65606",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\dungeon_gate_npcs_20261126\\BMSDungeonGates.java"
+      ]
+    },
+    {
+      "class": "bms/gates/KeyCheckoutAudit",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\entry_key_fix_20261126\\KeyCheckoutAudit.java",
+      "sha256": "a333171c606d82ea0c380edc75c65a0d5c831047ca7850f2ab08d3eade66ea5d",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\encounter-resource-packs-20261201\\BMSDungeonGates-1.0.0.jar",
+    "G:\\CodexWork\\fertilizers-forge-20261126\\BMSDungeonGates-1.0.0.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\entry_key_fix_20261126\\after\\plugins\\BMSDungeonGates-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}
